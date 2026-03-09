@@ -1,0 +1,372 @@
+{
+  "ftp://ftp_activities_sriyapai_ac_th@150.95.27.169:21": {
+    ".editorconfig": {
+      "type": "-",
+      "size": 223,
+      "lmtime": 0,
+      "modified": false
+    },
+    ".env": {
+      "type": "-",
+      "size": 677,
+      "lmtime": 0,
+      "modified": false
+    },
+    ".env.example": {
+      "type": "-",
+      "size": 743,
+      "lmtime": 0,
+      "modified": false
+    },
+    ".gitattributes": {
+      "type": "-",
+      "size": 157,
+      "lmtime": 0,
+      "modified": false
+    },
+    ".user.ini": {
+      "type": "-",
+      "size": 72,
+      "lmtime": 0,
+      "modified": false
+    },
+    ".vscode": {},
+    "SP_LOGO-1536x1536-1.png": {
+      "type": "-",
+      "size": 1443769,
+      "lmtime": 0,
+      "modified": false
+    },
+    "activities.sriyapai.ac.th.tar.gz": {
+      "type": "-",
+      "size": 9961579,
+      "lmtime": 0,
+      "modified": true
+    },
+    "admin.php": {
+      "type": "-",
+      "size": 154427,
+      "lmtime": 0,
+      "modified": true
+    },
+    "admin.php.encoding_fix.bak": {
+      "type": "-",
+      "size": 117585,
+      "lmtime": 1772394281578.5344,
+      "modified": false
+    },
+    "admin.php.encoding_fix2.bak": {
+      "type": "-",
+      "size": 117590,
+      "lmtime": 1772394940426.3223,
+      "modified": false
+    },
+    "api": {
+      "teacher": {
+        "add_student.php": {
+          "type": "-",
+          "size": 4485,
+          "lmtime": 0,
+          "modified": false
+        },
+        "add_students.php": {
+          "type": "-",
+          "size": 7389,
+          "lmtime": 0,
+          "modified": false
+        },
+        "club_setup.php": {
+          "type": "-",
+          "size": 15745,
+          "lmtime": 1772343247200.9832,
+          "modified": false
+        },
+        "delete_daily_record.php": {
+          "type": "-",
+          "size": 4124,
+          "lmtime": 0,
+          "modified": false
+        },
+        "get_attendance.php": {
+          "type": "-",
+          "size": 2628,
+          "lmtime": 0,
+          "modified": false
+        },
+        "get_attendance_overview.php": {
+          "type": "-",
+          "size": 6453,
+          "lmtime": 0,
+          "modified": false
+        },
+        "get_members.php": {
+          "type": "-",
+          "size": 1793,
+          "lmtime": 0,
+          "modified": false
+        },
+        "remove_student.php": {
+          "type": "-",
+          "size": 2825,
+          "lmtime": 0,
+          "modified": false
+        },
+        "save_attendance.php": {
+          "type": "-",
+          "size": 6235,
+          "lmtime": 0,
+          "modified": false
+        },
+        "search_students.php": {
+          "type": "-",
+          "size": 3406,
+          "lmtime": 0,
+          "modified": false
+        }
+      },
+      "admin": {
+        "manage.php": {
+          "type": "-",
+          "size": 12846,
+          "lmtime": 1772343278799.0298,
+          "modified": false
+        }
+      }
+    },
+    "assets": {
+      "css": {},
+      "js": {
+        "admin.js": {
+          "type": "-",
+          "size": 224216,
+          "lmtime": 0,
+          "modified": true
+        },
+        "admin.js.encoding_fix.bak": {
+          "type": "-",
+          "size": 334548,
+          "lmtime": 0,
+          "modified": false
+        },
+        "admin.js.encoding_fix2.bak": {
+          "type": "-",
+          "size": 214641,
+          "lmtime": 0,
+          "modified": false
+        },
+        "api.js": {
+          "type": "-",
+          "size": 1701,
+          "lmtime": 0,
+          "modified": false
+        },
+        "charts.js": {
+          "type": "-",
+          "size": 4835,
+          "lmtime": 0,
+          "modified": false
+        },
+        "components.js": {
+          "type": "-",
+          "size": 57453,
+          "lmtime": 0,
+          "modified": true
+        },
+        "main.js": {
+          "type": "-",
+          "size": 24360,
+          "lmtime": 0,
+          "modified": false
+        },
+        "realtime_ws.js": {
+          "type": "-",
+          "size": 10971,
+          "lmtime": 0,
+          "modified": false
+        },
+        "responsive_tables.js": {
+          "type": "-",
+          "size": 3124,
+          "lmtime": 0,
+          "modified": false
+        },
+        "state.js": {
+          "type": "-",
+          "size": 1204,
+          "lmtime": 0,
+          "modified": false
+        },
+        "teacher_attendance_overview.js": {
+          "type": "-",
+          "size": 8335,
+          "lmtime": 0,
+          "modified": false
+        },
+        "teacher_dashboard.js": {
+          "type": "-",
+          "size": 139951,
+          "lmtime": 0,
+          "modified": true
+        },
+        "teacher_dashboard.js.bak_20260301_163305": {
+          "type": "-",
+          "size": 156347,
+          "lmtime": 0,
+          "modified": false
+        },
+        "utils.js": {
+          "type": "-",
+          "size": 1789,
+          "lmtime": 0,
+          "modified": false
+        }
+      },
+      "no-image.svg": {
+        "type": "-",
+        "size": 725,
+        "lmtime": 0,
+        "modified": false
+      },
+      "templates": {}
+    },
+    "club.php": {
+      "type": "-",
+      "size": 16287,
+      "lmtime": 1773069970470.1045,
+      "modified": false
+    },
+    "clubs.php": {
+      "type": "-",
+      "size": 13404,
+      "lmtime": 1773069970470.1045,
+      "modified": false
+    },
+    "config": {},
+    "database.sql": {
+      "type": "-",
+      "size": 10980,
+      "lmtime": 0,
+      "modified": true
+    },
+    "database.sqlite": {
+      "type": "-",
+      "size": 4096,
+      "lmtime": 0,
+      "modified": false
+    },
+    "database.sqlite-shm": {
+      "type": "-",
+      "size": 32768,
+      "lmtime": 0,
+      "modified": false
+    },
+    "database.sqlite-wal": {
+      "type": "-",
+      "size": 366712,
+      "lmtime": 0,
+      "modified": false
+    },
+    "googlea0aa997d016d371f.html": {
+      "type": "-",
+      "size": 53,
+      "lmtime": 0,
+      "modified": false
+    },
+    "includes": {
+      "auth.php": {
+        "type": "-",
+        "size": 8837,
+        "lmtime": 0,
+        "modified": false
+      },
+      "functions.php": {
+        "type": "-",
+        "size": 77256,
+        "lmtime": 1772344071375.5413,
+        "modified": false
+      },
+      "seat_authority.php": {
+        "type": "-",
+        "size": 19802,
+        "lmtime": 0,
+        "modified": false
+      }
+    },
+    "index.php": {
+      "type": "-",
+      "size": 33763,
+      "lmtime": 0,
+      "modified": true
+    },
+    "loaderio-2cbb9f7c960bdd8196305286f85f1047.txt": {
+      "type": "-",
+      "size": 41,
+      "lmtime": 0,
+      "modified": false
+    },
+    "node_modules": {},
+    "package-lock.json": {
+      "type": "-",
+      "size": 58947,
+      "lmtime": 0,
+      "modified": false
+    },
+    "package.json": {
+      "type": "-",
+      "size": 620,
+      "lmtime": 0,
+      "modified": false
+    },
+    "reset_password.php": {
+      "type": "-",
+      "size": 16889,
+      "lmtime": 0,
+      "modified": true
+    },
+    "robots.txt": {
+      "type": "-",
+      "size": 455,
+      "lmtime": 1773067316465.11,
+      "modified": false
+    },
+    "sitemap.xml": {
+      "type": "-",
+      "size": 275,
+      "lmtime": 1773067316464.594,
+      "modified": false
+    },
+    "teacher.php": {
+      "type": "-",
+      "size": 105104,
+      "lmtime": 0,
+      "modified": true
+    },
+    "teacher.php.bak_20260301_163305": {
+      "type": "-",
+      "size": 89142,
+      "lmtime": 0,
+      "modified": false
+    },
+    "teacher.php.mojibake.bak": {
+      "type": "-",
+      "size": 94197,
+      "lmtime": 0,
+      "modified": false
+    },
+    "teacher.php.pre_line_fix.bak": {
+      "type": "-",
+      "size": 82623,
+      "lmtime": 0,
+      "modified": false
+    },
+    "teacher_attendance_overview.php": {
+      "type": "-",
+      "size": 19751,
+      "lmtime": 0,
+      "modified": true
+    },
+    "uploads": {},
+    "worker": {}
+  },
+  "$version": 1
+}

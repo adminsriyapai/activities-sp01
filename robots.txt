@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Disallow: /admin.php
+Disallow: /teacher.php
+Disallow: /teacher_attendance_overview.php
+Disallow: /reset_password.php
+Disallow: /api/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /worker/
+Disallow: /uploads/reports/
+Disallow: /node_modules/
+Disallow: /database.sql
+Disallow: /database.sqlite
+Disallow: /database.sqlite-shm
+Disallow: /database.sqlite-wal
+Disallow: /*.bak$
+
+Sitemap: https://activities.sriyapai.ac.th/sitemap.xml

@@ -1,0 +1,8 @@
+# Normalize text files to UTF-8 friendly LF line endings in repo.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.svg text eol=lf

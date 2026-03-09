@@ -1,0 +1,17 @@
+{
+    "host": "150.95.27.169",
+    "username": "ftp_activities_sriyapai_ac_th",
+    "password": "cac51d047c96a8",
+    "remotePath": "",
+    "protocol": "ftp",
+    "port": 21,
+    "fileNameEncoding": "utf8",
+    "autoUpload": false,
+    "autoDelete": false,
+    "autoDownload": false,
+    "ignore": [
+        ".git",
+        "/.vscode"
+        
+    ]
+}
